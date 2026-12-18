@@ -1,0 +1,16 @@
+node_modules/
+output/
+dist/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.pem
+*.key
+*.tmp
+*.bak
+*~
+Thumbs.db

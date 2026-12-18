@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MarkTree · 书签树</title>
+  <link rel="icon" href="icons/marktree.svg">
+  <link rel="stylesheet" href="styles/panel.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="icons/marktree.svg" alt="" width="24" height="24"><strong>MarkTree</strong>
+      <div class="spacer"></div>
+      <button id="undo" data-icon="undo" title="撤销 (Ctrl+Z)" disabled></button>
+      <button id="settings" data-icon="settings" title="设置"></button>
+    </div>
+    <nav aria-label="固定目录">
+      <div id="pins"></div>
+      <button id="pin-add" data-icon="plus" title="添加固定目录"></button>
+    </nav>
+    <div class="search">
+      <span data-icon="search"></span>
+      <input id="query" autocomplete="off" placeholder="搜索当前目录" aria-label="搜索书签">
+      <kbd>Ctrl F</kbd>
+      <button id="clear" data-icon="close" title="清空搜索" hidden></button>
+    </div>
+    <div id="tools">
+      <button id="root" title="切换根目录" aria-haspopup="dialog"><span id="root-name">书签栏</span><span data-icon="down"></span></button>
+      <div class="spacer"></div>
+      <button id="star" data-icon="starPlus" title="收藏当前网页 (Alt+Enter)"></button>
+      <button id="folder" data-icon="folderPlus" title="新建文件夹"></button>
+      <button id="more" data-icon="more" title="更多操作"></button>
+    </div>
+  </header>
+  <main id="tree" role="tree" aria-label="书签树" aria-multiselectable="true" tabindex="0">
+    <div id="rows" role="presentation"></div>
+    <div id="empty" hidden></div>
+  </main>
+  <footer>
+    <span id="counts" role="status">正在读取书签…</span>
+    <div class="spacer"></div>
+    <button id="expand" data-icon="expand" title="全部展开"></button>
+    <button id="collapse" data-icon="collapse" title="全部折叠"></button>
+  </footer>
+  <div id="toast" role="status" hidden></div>
+  <div id="menu" role="menu" hidden></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

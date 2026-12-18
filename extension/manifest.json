@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "MarkTree - 树形书签管理器",
+  "version": "1.0.0",
+  "homepage_url": "https://github.com/gxxtsz/MarkTree",
+  "minimum_chrome_version": "134",
+  "description": "在侧边栏固定常用文件夹，搜索、拖动和批量整理 Chrome 书签。",
+  "permissions": [
+    "bookmarks",
+    "sidePanel",
+    "storage",
+    "tabs",
+    "favicon"
+  ],
+  "action": {
+    "default_title": "打开或收起 MarkTree"
+  },
+  "icons": {
+    "16": "icons/marktree-16.png",
+    "24": "icons/marktree-24.png",
+    "32": "icons/marktree-32.png",
+    "48": "icons/marktree-48.png",
+    "64": "icons/marktree-64.png",
+    "128": "icons/marktree-128.png"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
